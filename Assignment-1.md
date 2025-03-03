@@ -245,32 +245,24 @@ with at least the functionality and methods as described above.
 * Point
 * Line
 * AbstractArtDrawing
-* Ball
-* Velocity
-* BouncingBallAnimation
-* MultipleBouncingBallsAnimation
-* MultipleFramesBouncingBallsAnimation
+
 
 Your `build.xml` includes the targets `compile` to compile everything, 
-`clean` to delete the bin folder, `check` to run the checkstyle and `run-gui-example`, `run2`, `run3.2`, `run3.3`, `run3.4` as described above. 
-Remember you can specify command line arguments like this:
+`clean` to delete the bin folder, `check` to run the checkstyle and `run-gui-example`, `run1`, `run2`, as described above. 
 
-```bash
-> ant run3.4 -Dargs="4 12 26 10"
-```
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as `build.xml`.
 
 **Make sure you submit the assignment according to the submission instructions. **
-**Run the task on the university's servers (for example, with Mobox) and on the CMD and make sure that it runs with the runing command outside your workspace with the folder you're actually submit. **
+**Run the task on the university's servers (for example, with Mobax) and on the CMD and make sure that it runs with the runing command outside your workspace with the folder you're actually submitting. **
 
 ## Several End Notes
 
-* Open your mind - in this assignment (and other to come), we provide you with some classes and methods which are **obligatory** in your implementation; but it is very likely that you need to implement other classes and methods to make the job right. Good design is a key to your success in the course assignments.
-* You are welcome to search the web for technical issues, mathematical or programming questions, and pretty much everything. Use it. Google would be your mentor for all your professional life. (The only think you can't do is copy code from published solutions, but you can re-write same ideas in your own code).
+* Open your mind - in this assignment (and others to come), we provide you with some classes and methods that are **obligatory** in your implementation, but it is very likely that you need to implement other classes and methods to make the job right. Good design is a key to your success in the course assignments.
+* You are welcome to search the web for technical issues, mathematical or programming questions, and pretty much everything. Use it. Google will be your mentor for all your professional life. (The only thing you can't do is copy code from published solutions, but you can re-write the same ideas in your own code).
 * As (almost) all the following assignments will be built on top of this one (especially the `Line` and `Ball` classes), it is important you test them as much as you can. You'll get feedback on the assignment, but a 100 score does **not** guarantee that you don't have bugs, which you might only be aware of during the following assignments.    
 * You are not allowed to use the `java.awt.geom.Line2D` class.
-* Think which cases can be problematic in your code and how you deal with them
+* Think about which cases can be problematic in your code and how you deal with them
 
 
 Good Luck!

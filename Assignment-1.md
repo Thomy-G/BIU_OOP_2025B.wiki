@@ -220,8 +220,8 @@ If your intersection points are not correct, you may want to debug the Line clas
 ### What to submit?
 For this task, you should include all the relevant classes. The `run2` target in the `build.xml` would run the drawing code, which should reside in a class called `AbstractArtDrawing`.
 
-(all tasks, including this one, will be submitted in the same zip file)
-In the final submission, you should have 10 lines and the screen size will be the same as the size defined in the task.
+(all tasks, including this one, will be submitted in the same zip file.)
+In the final submission, you should have 10 lines, and the screen size should be a reasonable size (e.g, 800x600). 
 
 ### Notes & Edge cases
 * All notes regarding the previous section still hold. 
@@ -254,7 +254,7 @@ Your `build.xml` includes the targets `compile` to compile everything,
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as `build.xml`.
 
 **Make sure you submit the assignment according to the submission instructions. **
-**Run the task on the university's servers (for example, with Mobax) and on the CMD and make sure that it runs with the runing command outside your workspace with the folder you're actually submitting. **
+**Run the task on the university's servers (for example, with Mobax) and on the CMD and make sure that it runs with the running command outside your workspace with the folder you're actually submitting. **
 
 ## Several End Notes
 

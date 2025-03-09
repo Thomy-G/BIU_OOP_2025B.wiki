@@ -1,14 +1,14 @@
 ## Objects, Geometry, and Abstract Art
 
-In this assignment you will start working with **Objects**. You will define **Classes** and instantiate objects of those classes.  The code in this assignment will be used in later assignments.
+In this assignment, you will start working with **Objects**. You will define **Classes** and instantiate objects of those classes.  The code in this assignment will be used in later assignments.
 
 First, please read about working with multiple classes: [[MultFiles]]. (You can ignore the mentioned `biuoop-1.4.jar` for now, we will explain about it in [Part 2](#part-2-gui-and-abstract-art).).
 
-We supply this [build.xml](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass2/build.xml) for the assignment.
-Recommendation: read the entire assignment before you start writing it.
+We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/build.xml) for the assignment.
+Recommendation: Read the entire assignment before you start writing it.
 
 ## Important Note
-In this course, your plan should simply just work. Just like real programmers, you need to think about odd edge cases that might occur - **nothing should cause your program to crash**. It is your responsibility to deal with these edge cases.
+In this course, your plan should simply work. Just like real programmers, you need to think about odd edge cases that might occur - **nothing should cause your program to crash**. It is your responsibility to deal with these edge cases.
 
 Open your mind - in this assignment (and the following assignments), we provide you with some classes and methods which are **obligatory** in your implementation; but it is very likely that you need to implement other classes and methods to complete the assignment. Good design is key to your success in these assignments.
 
@@ -95,7 +95,7 @@ The `intersectionWith(Line other)` method is a bit complicated.
 You can find some hints about how to calculate the intersection between two line segments [here](http://www.mathopenref.com/coordintersection.html).
 
 ### Testing your code
-You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass2/GeometryTester.java) class.
+You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/GeometryTester.java) class.
 
 ### What to submit?
 
@@ -111,7 +111,7 @@ Note that no `run` target in the `build.xml` correspond to this task.
 
 * Lines are defined as equal if they are the same visually - that is, even if the starting point of one line is the end of another line & vice versa, they are considered equal.
 
-* As you learned in Introduction To Computer Science, computers representation of number are finite, and thus not completely accurate. Therefore, it is common to compare doubles using a threshold. You can read more about it in google, and see the usage of it in the [GeometryTester](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass2/GeometryTester.java) class. 
+* As you learned in Introduction To Computer Science, computers' representation of numbers are finite and thus not completely accurate. Therefore, it is common to compare doubles using a threshold. You can read more about it in google, and see the usage of it in the [GeometryTester](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/GeometryTester.java) class. 
 
 ## Part 2: GUI and Abstract Art
 
@@ -157,8 +157,8 @@ as well as classes from the `java.util` and `java.awt` packages
 which are part of the java runtime environment (and are always available).
 
 The `GUI`, `DrawSurface` and `Sleeper` classes belong to the `biuoop` package, 
-which are defined in the [biuoop-1.4.jar](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/biuoop-1.4.jar) file. In order to use this code, 
-java needs to know where to look for it. 
+which are defined in the [biuoop-1.4.jar](https://github.com/koganam1/BIU_OOP_2025B/blob/main/biuoop-1.4.jar) file. In order to use this code, 
+Java needs to know where to look for it. 
 After you download the `biuoop-1.4.jar` file and put it in the directory of the assignment (**not** in the `src`),
 Compile and run the code using:
 ```bash
@@ -200,7 +200,7 @@ For further details, see [the documentation for the biuoop package](https://u.cs
 
 Your goal is to use the GUI class to generate random pictures like the following:
 
-![lines intersection](https://github.com/HodyahAdler/BIU_OOP_winter2024/blob/main/ass2/lines_intersections.png)
+![lines intersection](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass1/lines_intersections.png)
 
 In this image, we have 10 lines, drawn in black. The middle point in each line is indicated in blue,
 while the intersection points between the lines are indicated in red (the points are filled circles

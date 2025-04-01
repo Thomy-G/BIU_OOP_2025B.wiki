@@ -23,7 +23,7 @@ You will draw balls (which are circles) and move them across the screen.
 ### What to submit?
 You need to include all the classes defined below.
 
-The target `ant run3.2` will run the `BouncingBallAnimation` class, and `ant run3.3` will run the `MultipleBouncingBallsAnimation` class.
+The target `ant run2` will run the `BouncingBallAnimation` class, and `ant run3.3` will run the `MultipleBouncingBallsAnimation` class.
 
 ### Task 1: Static Balls which you can draw.
 
@@ -229,11 +229,11 @@ with at least the functionality and methods as described above.
 * MultipleFramesBouncingBallsAnimation
 
 Your `build.xml` includes the targets `compile` to compile everything, 
-`clean` to delete the bin folder, `check` to run the checkstyle and `run3.2`, `run3.3`, `run3.4` as described above. 
+`clean` to delete the bin folder, `check` to run the checkstyle and `run2`, `run3`, `run4` as described above. 
 Remember you can specify command line arguments like this:
 
 ```bash
-> ant run3.4 -Dargs="4 12 26 10"
+> ant run4 -Dargs="4 12 26 10"
 ```
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as `build.xml`.

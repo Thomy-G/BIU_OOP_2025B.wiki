@@ -209,7 +209,7 @@ As before, this program is invoked from the commandline, and each argument is a 
 ###  Special cases and notes
 * Bullets in the yellow frame cannot collide with bullets in the gray frame - the yellow frame will simply hide them.
 * The points you are given are not necessarily in the proper range & have the proper size, think about how to fix these edge cases. Any reasonable behavior will be accepted.   
-* Similarly to part 2, you must use a threshold to compare doubles in the relevant cases. 
+* Similarly to assignment 1, you must use a threshold to compare doubles in the relevant cases. 
 
 ## A note on checkstyle
 

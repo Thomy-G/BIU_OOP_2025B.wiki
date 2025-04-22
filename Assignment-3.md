@@ -19,7 +19,7 @@ A new Object-oriented construct we will use are Interfaces.
 In this assignment, you will create many classes/methods and the project is starting to grow.
 It's a good time to apply what we learnt in class about testing your code, the earlier the better.
 
-We supply this [build.xml](https://github.com/HodyahAdler/-BIUoop2022summer/blob/main/ass3/build.xml) for the assignment.
+We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass3/build.xml) for the assignment.
 
 ## Interfaces
 

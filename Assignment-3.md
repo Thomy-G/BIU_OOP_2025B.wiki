@@ -1,6 +1,6 @@
 <!-- @format -->
 
-*Due Date: 4.2.24*
+*Due Date: 5.5.25*
 
 # Collision Detection, Paddle and Blocks
 

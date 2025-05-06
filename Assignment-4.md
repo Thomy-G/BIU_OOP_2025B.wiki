@@ -1,4 +1,4 @@
-*Due Date: 20.7.25*
+*Due Date: 20.5.25*
 ## Logical Expressions, Nand and Nor Logic and Logical Simplification
 
 In this assignment we will put aside our game for a little while, and delve instead

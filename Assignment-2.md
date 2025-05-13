@@ -207,6 +207,25 @@ Notice that the number of balls is not fixed -- use an array to store the balls.
 Now we want to create two frames -- one of them is a grey rectangle from `(50,50)` to `(500,500)`, and the other is
 a yellow rectangle from `(450,450)` to `(600,600)`.  We want the first half of the balls to be inside the grey rectangle, and the second half of the balls to be outside both rectangles (See image to understand better).
 
+Next assignment will go deeply in how to implement collision consistently but this time it's up to you to decide how you want to do it.
+
+The `Rectangle` class will be used heavily in future assignments, it is your choice to use it now, but it will be easier to use it for frames now and repurpose it later:
+
+```java
+public class Rectangle {
+
+   // Create a new rectangle with location and width/height.
+   public Rectangle(Point upperLeft, double width, double height);
+
+   // Return the width and height of the rectangle
+   public double getWidth();
+   public double getHeight();
+
+   // Returns the upper-left point of the rectangle.
+   public Point getUpperLeft();
+}
+```
+
 Your program should be called `MultipleFramesBouncingBallsAnimation`.
 As before, this program is invoked from the command line, and each argument is a size of a Ball:
 ```bash
